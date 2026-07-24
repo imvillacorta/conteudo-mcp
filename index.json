@@ -1,0 +1,43 @@
+{
+  "profile": {
+    "name": "Ivan",
+    "family": {
+      "spouse": {
+        "name": "Geovana"
+      },
+      "children": [
+        {
+          "name": "Helena"
+        }
+      ],
+      "pets": [
+        {
+          "name": "Sexta Feira",
+          "species": "Dog"
+        }
+      ]
+    }
+  },
+  "interests": {
+    "sports": {
+      "favoriteFootballTeam": "Palmeiras"
+    },
+    "gaming": {
+      "platforms": ["PlayStation 5"],
+      "favoriteGames": [
+        {
+          "title": "Death Stranding"
+        },
+        {
+          "title": "Red Dead Redemption 2"
+        },
+        {
+          "title": "Ghost of Tsushima"
+        },
+        {
+          "title": "The Last of Us"
+        }
+      ]
+    }
+  }
+}
